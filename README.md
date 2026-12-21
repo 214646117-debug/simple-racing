@@ -1,12 +1,19 @@
 # 🏁 Simple Racing
 
-> 一款纯前端、零依赖、单文件即可游玩的双人竞速网页小游戏。Canvas 2D 渲染，打开浏览器就能跑。
+> 一款纯前端、零依赖、无需构建的双人竞速网页小游戏。Canvas 2D 渲染，打开浏览器就能跑。
 
-![status](https://img.shields.io/badge/status-playable-brightgreen) ![tech](https://img.shields.io/badge/tech-Vanilla%20JS%20%2B%20Canvas-blue) ![size](https://img.shields.io/badge/size-1%20file%20%E2%9D%97-orange) [![license](https://img.shields.io/badge/license-MIT-green)](#license)
+![status](https://img.shields.io/badge/status-playable-brightgreen) ![tech](https://img.shields.io/badge/tech-Vanilla%20JS%20%2B%20Canvas-blue) ![license](https://img.shields.io/badge/license-MIT-green)
+
+## 🔗 链接
+
+- **仓库地址**：[github.com/214646117-debug/simple-racing](https://github.com/214646117-debug/simple-racing)
+- **在线试玩**：<https://214646117-debug.github.io/simple-racing/>
+
+> 如果在线地址暂时打不开，请到仓库右上角点 ⭐ 收藏；页面开启 GitHub Pages 后即可直接游玩。
 
 ## ✨ 亮点
 
-- **零构建、零依赖**：全部代码内联在一个 `index.html` 里，不装任何东西，双击即玩。
+- **零构建、零依赖**：不装任何框架、不跑打包流程，一个静态站点即可运行。
 - **双人竞速**：本地同屏对战，比谁先冲线、谁吃的金币多。
 - **多赛道多风景**：山林、海岸、落日峡谷、城市夜景，搭配经典公路、高速长直道、连续短弯、纯直线。
 - **三辆赛车可选**：闪电方程式 / 海风跑车 / 山野越野车，手感各异。
@@ -37,22 +44,20 @@ python3 -m http.server 8000
 
 然后访问 <http://localhost:8000>。
 
-## 🕹️ 在线试玩
-
-> 仓库开启 GitHub Pages 后，可在下方地址直接游玩（发布后生效）。
-
 ## 🛠️ 技术实现
 
-- HTML / CSS / 原生 JavaScript，内联于单个 `index.html`
+- HTML / CSS / 原生 JavaScript，无外部请求、无框架、无打包步骤
 - Canvas 2D 渲染道路、车辆、金币与特效
-- 无外部资源请求、无框架、无打包步骤
-- 改装与解锁进度保存在本地
+- 改装与解锁进度保存在浏览器本地
 
 ## 📁 目录结构
 
 ```
 simple-racing/
-├── index.html   # 游戏全部代码（结构 + 样式 + 逻辑）
+├── index.html   # 页面结构
+├── style.css    # 样式
+├── game-a.js    # 游戏逻辑（前半部分：状态、双人对战、赛车绘制）
+├── game-b.js    # 游戏逻辑（后半部分：场景、渲染、操作与主循环）
 └── README.md    # 项目介绍
 ```
 
