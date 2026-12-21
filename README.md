@@ -9,7 +9,7 @@
 - **仓库地址**：[github.com/214646117-debug/simple-racing](https://github.com/214646117-debug/simple-racing)
 - **在线试玩**：<https://214646117-debug.github.io/simple-racing/>
 
-> 如果在线地址暂时打不开，请到仓库右上角点 ⭐ 收藏；页面开启 GitHub Pages 后即可直接游玩。
+> 点开「在线试玩」即可直接游玩；觉得不错的话，欢迎到仓库右上角点一颗 ⭐ 收藏。
 
 ## ✨ 亮点
 
